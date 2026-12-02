@@ -1,0 +1,46 @@
+{
+  "primary_ratings": 42,
+  "primary_unchanged": true,
+  "analysis": "exploratory leave-one-assessor-out case means; at least one rating remains for every report",
+  "rows": [
+    {
+      "omitted_assessor": "human1",
+      "cases": 7,
+      "synthesis_minus_baseline": 0.714285714285714,
+      "guardrail_minus_synthesis": -0.21428571428571352
+    },
+    {
+      "omitted_assessor": "human2",
+      "cases": 7,
+      "synthesis_minus_baseline": 0.6428571428571428,
+      "guardrail_minus_synthesis": -0.07142857142857117
+    },
+    {
+      "omitted_assessor": "human3",
+      "cases": 7,
+      "synthesis_minus_baseline": 0.6428571428571432,
+      "guardrail_minus_synthesis": 0.14285714285714235
+    },
+    {
+      "omitted_assessor": "human4",
+      "cases": 7,
+      "synthesis_minus_baseline": 0.35714285714285676,
+      "guardrail_minus_synthesis": 0.3571428571428572
+    },
+    {
+      "omitted_assessor": "human5",
+      "cases": 7,
+      "synthesis_minus_baseline": 0.8571428571428572,
+      "guardrail_minus_synthesis": -0.2142857142857144
+    }
+  ],
+  "synthesis_minus_baseline_range": [
+    0.35714285714285676,
+    0.8571428571428572
+  ],
+  "guardrail_minus_synthesis_range": [
+    -0.2142857142857144,
+    0.3571428571428572
+  ],
+  "interpretation": "Sensitivity does not repair negative inter-rater agreement or justify excluding an assessor."
+}

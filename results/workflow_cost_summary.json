@@ -1,0 +1,65 @@
+{
+  "tariff": {
+    "input_per_million_usd": 1.1,
+    "output_per_million_usd": 5.5,
+    "provider": "Amazon Bedrock",
+    "model": "Claude Haiku 4.5",
+    "scope": "standard in-region and geographic cross-region inference",
+    "effective_date": "2026-11-09",
+    "source": "https://assets.claude.com/a04aca860a54b7323e33f449706e9b43680e1346.pdf",
+    "source_page": 9
+  },
+  "runs": [
+    {
+      "case": "cholesterol_integrated",
+      "initial_input_tokens": 20765,
+      "initial_output_tokens": 5049,
+      "initial_llm_usd": 0.050611,
+      "billable_instance_seconds": 124,
+      "instance_usd": 0.016877777777777776,
+      "initial_execution_usd": 0.06748877777777779,
+      "extra_report_llm_usd": 0.0148995,
+      "accounting": "M1, M2, Cloud fitting and initial M3"
+    },
+    {
+      "case": "diabetes_guarded_integrated",
+      "initial_input_tokens": 7407,
+      "initial_output_tokens": 3750,
+      "initial_llm_usd": 0.028772700000000002,
+      "billable_instance_seconds": 134,
+      "instance_usd": 0.018238888888888888,
+      "initial_execution_usd": 0.047011588888888886,
+      "extra_report_llm_usd": 0.0226523,
+      "accounting": "incremental; M1 shared with original diabetes execution"
+    },
+    {
+      "case": "diabetes_integrated",
+      "initial_input_tokens": 17581,
+      "initial_output_tokens": 5316,
+      "initial_llm_usd": 0.048577100000000005,
+      "billable_instance_seconds": 129,
+      "instance_usd": 0.017558333333333332,
+      "initial_execution_usd": 0.06613543333333334,
+      "extra_report_llm_usd": 0.0,
+      "accounting": "M1, M2, Cloud fitting and initial M3"
+    }
+  ],
+  "recorded_integrated_evaluation": {
+    "input_tokens": 52706,
+    "output_tokens": 19552,
+    "calls": 33,
+    "llm_usd": 0.1655126,
+    "billable_instance_seconds": 739,
+    "instance_usd": 0.10058611111111111,
+    "core_service_total_usd": 0.2660987111111111,
+    "includes": "all recorded integrated/report calls, three successful jobs, two failed starts, and the argument-check job"
+  },
+  "difficult_request_diagnostic": {
+    "calls": 18,
+    "input_tokens": 11488,
+    "output_tokens": 4779,
+    "llm_usd": 0.038921300000000006,
+    "training_jobs": 0
+  },
+  "scope": "List-price estimate for measured inference and training consumption; excludes storage, logging, transfer and tax, and is not an invoice or a measured wall-clock total."
+}

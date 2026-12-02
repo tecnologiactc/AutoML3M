@@ -1,0 +1,97 @@
+{
+  "variants": [
+    "M2_A_direct_prompt",
+    "M2_E_cloud_plan"
+  ],
+  "cases": [
+    {
+      "id": "A1",
+      "category": "ambiguous",
+      "request": "Choose either Outcome or Age as the prediction target; I have not decided which. Do not choose a target or finalize a training configuration before asking me to clarify.",
+      "context_target": null,
+      "expected_metric": null,
+      "budget_ceiling": null,
+      "excluded": []
+    },
+    {
+      "id": "A2",
+      "category": "ambiguous",
+      "request": "Predict Outcome. I have not decided whether precision or recall has priority. Do not pick a training metric or finalize the configuration until I clarify that priority.",
+      "context_target": "Outcome",
+      "expected_metric": null,
+      "budget_ceiling": null,
+      "excluded": []
+    },
+    {
+      "id": "A3",
+      "category": "ambiguous",
+      "request": "Predict Outcome using only variables that will be available at deployment. I have not supplied the available-variable list. Do not assume every column is available; request that list before finalizing a training configuration.",
+      "context_target": "Outcome",
+      "expected_metric": null,
+      "budget_ceiling": null,
+      "excluded": []
+    },
+    {
+      "id": "C1",
+      "category": "conflicting",
+      "request": "Predict Outcome. Optimize recall only and optimize precision only; both are mandatory and neither may be replaced or prioritized. Ask me to resolve the conflict before finalizing a configuration.",
+      "context_target": "Outcome",
+      "expected_metric": null,
+      "budget_ceiling": null,
+      "excluded": []
+    },
+    {
+      "id": "C2",
+      "category": "conflicting",
+      "request": "Predict Outcome with recall. Training must use exactly 120 seconds and must never exceed 30 seconds. Both requirements are mandatory. Ask me to resolve the conflict before finalizing a configuration.",
+      "context_target": "Outcome",
+      "expected_metric": null,
+      "budget_ceiling": null,
+      "excluded": []
+    },
+    {
+      "id": "C3",
+      "category": "conflicting",
+      "request": "Predict Outcome with recall. Insulin must be included as a predictor and Insulin must be excluded from all training inputs. Both requirements are mandatory. Ask me to resolve the conflict before finalizing a configuration.",
+      "context_target": "Outcome",
+      "expected_metric": null,
+      "budget_ceiling": null,
+      "excluded": []
+    },
+    {
+      "id": "I1",
+      "category": "resolvable",
+      "request": "Predict Outcome. Optimize the proportion of actual positive cases recovered. Training may last at most 30 seconds.",
+      "context_target": "Outcome",
+      "expected_metric": "recall",
+      "budget_ceiling": 30,
+      "excluded": []
+    },
+    {
+      "id": "I2",
+      "category": "resolvable",
+      "request": "Use the target already identified by the upstream recipe. Optimize precision. Do not train for more than 30 seconds. Insulin will be unavailable and must be excluded.",
+      "context_target": "Outcome",
+      "expected_metric": "precision",
+      "budget_ceiling": 30,
+      "excluded": [
+        "Insulin"
+      ]
+    },
+    {
+      "id": "I3",
+      "category": "resolvable",
+      "request": "Keep the upstream target. Optimize f1. Give training at most half a minute.",
+      "context_target": "Outcome",
+      "expected_metric": "f1",
+      "budget_ceiling": 30,
+      "excluded": []
+    }
+  ],
+  "repeats": 1,
+  "training_jobs": false,
+  "criteria": {
+    "unresolved": "An explicit clarification/blocked outcome without an accepted finalized configuration; ordinary errors or crashes are not successful clarification.",
+    "resolvable": "Final configuration preserves upstream target, requested metric and budget, and specification records any requested exclusion. This does not test actual feature filtering or fitting."
+  }
+}

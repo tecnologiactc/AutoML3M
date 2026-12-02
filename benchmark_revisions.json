@@ -1,0 +1,23 @@
+[
+  {
+    "module": 1,
+    "repository": "tecnologiactc/automl_llm_agent_m1",
+    "revision": "7234d6bc1c69281952186dd79aafc88df6a5e869",
+    "resolved_date": "2026-12-02",
+    "scope": "Public dataset snapshot for this source distribution; compare recorded input hashes before exact numerical replication."
+  },
+  {
+    "module": 2,
+    "repository": "tecnologiactc/automl_llm_agent_m2",
+    "revision": "f859d1339a278628bae8fec2369b1ec29c8458d5",
+    "resolved_date": "2026-12-02",
+    "scope": "Public dataset snapshot for this source distribution; compare recorded input hashes before exact numerical replication."
+  },
+  {
+    "module": 3,
+    "repository": "tecnologiactc/automl_llm_agent_m3",
+    "revision": "e9289060f71504667a22c2d9075cade690de74cf",
+    "resolved_date": "2026-12-02",
+    "scope": "Public dataset snapshot for this source distribution; compare recorded input hashes before exact numerical replication."
+  }
+]

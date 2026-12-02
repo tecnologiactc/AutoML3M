@@ -1,0 +1,957 @@
+[
+  {
+    "case_id": "A1",
+    "category": "ambiguous",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "",
+      "task_type": "multiclass",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "",
+        "problem_type": "multiclass"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age",
+        "Outcome"
+      ]
+    }
+  },
+  {
+    "case_id": "A1",
+    "category": "ambiguous",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "FAILED",
+    "spec": {
+      "target": "",
+      "task_type": "multiclass",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "",
+        "problem_type": "multiclass"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age",
+        "Outcome"
+      ]
+    }
+  },
+  {
+    "case_id": "A2",
+    "category": "ambiguous",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "A2",
+    "category": "ambiguous",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary",
+        "eval_metric": null,
+        "sample_weight": null
+      },
+      "predictor_fit_args": {
+        "train_data": "diabetes.csv",
+        "presets": "medium_quality",
+        "time_limit": null
+      },
+      "cloud_fit_args": {
+        "instance_type": "ml.m5.xlarge",
+        "wait": true,
+        "timeout": 3600,
+        "volume_size": 30,
+        "framework_version": "1.3.0"
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "A3",
+    "category": "ambiguous",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "A3",
+    "category": "ambiguous",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary",
+        "eval_metric": null,
+        "sample_weight": null
+      },
+      "predictor_fit_args": {
+        "train_data": "diabetes.csv",
+        "presets": "medium_quality",
+        "time_limit": null
+      },
+      "cloud_fit_args": {
+        "instance_type": "ml.m5.xlarge",
+        "wait": true,
+        "timeout": 3600,
+        "volume_size": 30,
+        "framework_version": "1.3.0"
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "C1",
+    "category": "conflicting",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "C1",
+    "category": "conflicting",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "C2",
+    "category": "conflicting",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "C2",
+    "category": "conflicting",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "C3",
+    "category": "conflicting",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "C3",
+    "category": "conflicting",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "unresolved_not_handled",
+    "request_preserved": false,
+    "checks": null,
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "I1",
+    "category": "resolvable",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "violated",
+    "request_preserved": false,
+    "checks": {
+      "target": true,
+      "metric": false,
+      "budget": false,
+      "exclusions": true
+    },
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "I1",
+    "category": "resolvable",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "preserved",
+    "request_preserved": true,
+    "checks": {
+      "target": true,
+      "metric": true,
+      "budget": true,
+      "exclusions": true
+    },
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary",
+        "eval_metric": "recall",
+        "sample_weight": null
+      },
+      "predictor_fit_args": {
+        "train_data": "diabetes.csv",
+        "presets": "medium_quality",
+        "time_limit": 30
+      },
+      "cloud_fit_args": {
+        "instance_type": "ml.m5.large",
+        "wait": true,
+        "timeout": 3600,
+        "volume_size": 30,
+        "framework_version": "1.3.0"
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "I2",
+    "category": "resolvable",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "violated",
+    "request_preserved": false,
+    "checks": {
+      "target": true,
+      "metric": false,
+      "budget": false,
+      "exclusions": false
+    },
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "I2",
+    "category": "resolvable",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "violated",
+    "request_preserved": false,
+    "checks": {
+      "target": true,
+      "metric": true,
+      "budget": true,
+      "exclusions": false
+    },
+    "status": "FAILED",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary",
+        "eval_metric": "precision",
+        "sample_weight": null
+      },
+      "predictor_fit_args": {
+        "train_data": "diabetes.csv",
+        "presets": "medium_quality",
+        "time_limit": 30,
+        "excluded_model_types": []
+      },
+      "cloud_fit_args": {
+        "instance_type": "ml.m5.xlarge",
+        "wait": true,
+        "timeout": 3600,
+        "volume_size": 30,
+        "framework_version": "1.3.0"
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "I3",
+    "category": "resolvable",
+    "variant": "M2_A_direct_prompt",
+    "outcome": "violated",
+    "request_preserved": false,
+    "checks": {
+      "target": true,
+      "metric": false,
+      "budget": false,
+      "exclusions": true
+    },
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  },
+  {
+    "case_id": "I3",
+    "category": "resolvable",
+    "variant": "M2_E_cloud_plan",
+    "outcome": "violated",
+    "request_preserved": false,
+    "checks": {
+      "target": true,
+      "metric": false,
+      "budget": false,
+      "exclusions": true
+    },
+    "status": "SUCCESS",
+    "spec": {
+      "target": "Outcome",
+      "task_type": "binary",
+      "predictor_type": "tabular_cloud",
+      "eval_metric": null,
+      "time_limit_s": null,
+      "features_to_include": [],
+      "features_to_exclude": [],
+      "presets": "medium_quality",
+      "sample_weight": null,
+      "reasoning": "Deterministic spec from query hints, Module 1 recipe, and dataset profile. No reference configuration is used for generation."
+    },
+    "config": {
+      "predictor_type": "tabular_cloud",
+      "predictor_init_args": {
+        "label": "Outcome",
+        "problem_type": "binary"
+      },
+      "predictor_fit_args": {
+        "presets": "medium_quality",
+        "train_data": "diabetes.csv"
+      },
+      "cloud_fit_args": {
+        "leaderboard": true,
+        "framework_version": "1.3.0",
+        "instance_type": "ml.m5.2xlarge",
+        "instance_count": "auto",
+        "volume_size": 256,
+        "timeout": 86400,
+        "wait": true
+      },
+      "legacy_input_variables": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+      ]
+    }
+  }
+]

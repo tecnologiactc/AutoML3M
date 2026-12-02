@@ -1,0 +1,6 @@
+variant_id,quality,quality_ci95_low,quality_ci95_high,n_datasets
+M1_A_rules_profile,0.575047,0.436901,0.741252,7
+M1_B_llm_semantic,0.806133,0.605741,0.955813,7
+M1_C_literature_gate,0.805611,0.611612,0.954631,7
+M1_D_schema_aware,0.806495,0.612100,0.955243,7
+M1_E_full_agent,0.806027,0.610335,0.954282,7

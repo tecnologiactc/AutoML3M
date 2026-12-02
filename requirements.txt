@@ -1,0 +1,8 @@
+boto3==1.44.12
+pandas==2.3.3
+numpy==2.5.5
+pydantic==2.14.4
+langgraph==0.6.11
+langchain-core==0.3.86
+langchain-aws==0.2.35
+langchain-tavily==0.2.17

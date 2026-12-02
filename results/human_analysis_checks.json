@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "fixtures": [
+    "perfect agreement",
+    "negative agreement",
+    "constant undefined agreement"
+  ],
+  "agreement": {
+    "factualCorrectness": {
+      "independent_matrix_alpha": -0.1950421882071407,
+      "matches_frozen_analysis": true
+    },
+    "usefulness": {
+      "independent_matrix_alpha": -0.09737531376186848,
+      "matches_frozen_analysis": true
+    }
+  },
+  "case_means_recomputed": true,
+  "paired_intervals_recomputed": true,
+  "source_hashes_recorded": true,
+  "ratings_excluded": 0
+}

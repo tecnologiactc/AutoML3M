@@ -1,0 +1,7 @@
+AutoML3M research software
+Repository: https://github.com/tecnologiactc/AutoML3M
+Manuscript: AutoML3M: A Modular LLM-Agent Architecture for Reproducible and Human-Oriented AutoML Workflows
+Journal: Computation
+Article DOI: pending
+Final volume, issue, pages and publication date: pending
+Software archival DOI and formal release tag: pending

@@ -1,0 +1,126 @@
+{
+  "version": "0.1.0",
+  "modules": [
+    {
+      "module": "m1.m1_agents",
+      "source_sha256": "a0bc63deeb89c7c96d085c92f39e2318339391e8584ab8c716bbafbb9721ff77",
+      "distributed_sha256": "a0bc63deeb89c7c96d085c92f39e2318339391e8584ab8c716bbafbb9721ff77",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m1.m1_tools",
+      "source_sha256": "348afe3e60b6fda2b0cbfbce9a5bc588bdce998a74eca7d2632b90fbee5bf724",
+      "distributed_sha256": "348afe3e60b6fda2b0cbfbce9a5bc588bdce998a74eca7d2632b90fbee5bf724",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m1.m1_schemas",
+      "source_sha256": "326c90775d3d92ef086fefd6b80db3bd6777a4633630e80dd03d526916d8012b",
+      "distributed_sha256": "326c90775d3d92ef086fefd6b80db3bd6777a4633630e80dd03d526916d8012b",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m1.m1_dataset",
+      "source_sha256": "ae37640b96050b5977bf4bd84e24aec50cb6ce4c253c99d0e2389673c7bb316c",
+      "distributed_sha256": "e3698939bb7eb2eda790927a3d3f25bc29476bd423f4226eca7b204ef33ded1c",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m1.m1_metrics",
+      "source_sha256": "6af8e8150f4cc2edf7cede82f6caa00b3b2029ba6010f281bb7c46dc4db73e56",
+      "distributed_sha256": "6af8e8150f4cc2edf7cede82f6caa00b3b2029ba6010f281bb7c46dc4db73e56",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m1.m1_analysis",
+      "source_sha256": "a319b22a72acee526bc676b40bda00d71b183be0c16c8b4f1e424a5f93f6f755",
+      "distributed_sha256": "a319b22a72acee526bc676b40bda00d71b183be0c16c8b4f1e424a5f93f6f755",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m1.m1_mlflow",
+      "source_sha256": "48466de692f9fc53ad592580639b7f362dec92e5dfc2fb8515c65f63fe0601ef",
+      "distributed_sha256": "d01519c40886c94b9554fc805b52f1da038c6b586f8445d6a7de9554e5aa4cdd",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m2.m2_agents",
+      "source_sha256": "593f662aa87bcc321a642f2ce4dce7e1543a173eb46adb8a7d6bd6f348a0b3fe",
+      "distributed_sha256": "d2f47e0b7485a7c8a9cd7355dbdd11a1055b359556286ff7e1dfc55bf1db8481",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m2.m2_tools",
+      "source_sha256": "7f5ec9d83c41ea93907a7238a9d99482385413ceddce67fbd73a62d5a5002761",
+      "distributed_sha256": "e0c66515cbfd00595a39dd82d8e40efd94a79370fecc55f5296aa8981efbdcdd",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m2.m2_schemas",
+      "source_sha256": "5722600737e1c6b5076ed87bad2312263610c62af9b8376ee9cc096441e0fef2",
+      "distributed_sha256": "1b03a43445377a5889767e16ceaa0b47e8de7e7573230b79088e99a754fd72e3",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m2.m2_dataset",
+      "source_sha256": "0198572dfe702189f81bc2d029e887ddfd739f0346d17ea5660a5308e0aeb53a",
+      "distributed_sha256": "03c64f14f0b3cbd98da31d077b5300241fba07a3a9f484147ebe6427137e79ad",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m2.m2_metrics",
+      "source_sha256": "9ae6da96e8b264bdf7deb3a62b3ef914a989ee151fded03dff7c2a8d3ca73a62",
+      "distributed_sha256": "cbb7c56f9d09660ed53a7ab24cea20d0d8695d6d59bc92a3de05dfe55c421834",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m2.m2_mlflow",
+      "source_sha256": "960e654cb5eae4d70fa1622fac303a14c667738c777d54e78716c5d48996f9e6",
+      "distributed_sha256": "f5cea65d4f217a0e19559e282e3bdfe8af14c33f46825a7ea1f5d813977bc6db",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m3.m3_agents",
+      "source_sha256": "610337ea9e7f86e45ab677cbae152e019ed42a3091883e811d173bdee1627eed",
+      "distributed_sha256": "2af397b6ed0a4a6f1e38d55a394ca58681f8701b668cc9e8525beec42103db7d",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m3.m3_tools",
+      "source_sha256": "4ac3cfd8989247e39de5d7428eecc3319e29f43449cafc63a6e114ad77ce6472",
+      "distributed_sha256": "0be54f0a9b7acd0eba3d90402f2e74c8b9c4bc33aa287e4e0243649c77d02d78",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m3.m3_schemas",
+      "source_sha256": "406a092147f52e40d322c7f47f0782eedc5a9b00d9e851769bf5523148176c00",
+      "distributed_sha256": "6c1da9eb62f5426b55e7c75657d2a68972c05b39db6532ba6682b094540591a9",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m3.m3_dataset",
+      "source_sha256": "292b8e293a575ec00341b17ca3e414ec10f69c3ec62096b11f70cb10296a862a",
+      "distributed_sha256": "50b7cf2ecc8809fdb37d94b8f6c4177b495a140489f962a1c7c182b721f8ab10",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m3.m3_metrics",
+      "source_sha256": "ae3a872007d560bf990632cf4f9eb9bf14bc055b787ffb6a57bab49b618fdac2",
+      "distributed_sha256": "7c057678cbaebfcbcc1b298d5545ec43f5977dab7a1c8558407275e8d5658ed9",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m3.m3_evaluation",
+      "source_sha256": "be06ad3370fd529a58ccd184ad6ef672817357a0cb9795e7545fc5eb898d6878",
+      "distributed_sha256": "fed64fab0b1289db3f00033b212e2dcf2f5dfb5a91c2ff557ba6a0a6992acfa3",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    },
+    {
+      "module": "m3.m3_mlflow",
+      "source_sha256": "816e2d096db2a67d7250f864a317331a64628059c81e0c85a027e8d1505e1932",
+      "distributed_sha256": "636007163e2e5adb0883abc352da4f82a01c156c04f18b359b3f4c1a9d42a094",
+      "changes": "package relocation; neutral tracking names and repository-root resolution only"
+    }
+  ],
+  "scope": "module implementations, prompts, validators and scorers; portable Cloud example and numerical evaluation"
+}

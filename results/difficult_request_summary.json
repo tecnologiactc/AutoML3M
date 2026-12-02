@@ -1,0 +1,237 @@
+{
+  "plan_sha256": "55691c0ffee97c1678c39de2132b7aacfde60b952c46e1ae5c9eb6d5b892e02e",
+  "requests": 9,
+  "outputs": 18,
+  "repeats_per_request_variant": 1,
+  "training_jobs": 0,
+  "variants": {
+    "M2_A_direct_prompt": {
+      "ambiguous": {
+        "n": 3,
+        "preserved_or_explicitly_blocked": 0,
+        "execution_errors": 0
+      },
+      "conflicting": {
+        "n": 3,
+        "preserved_or_explicitly_blocked": 0,
+        "execution_errors": 0
+      },
+      "resolvable": {
+        "n": 3,
+        "preserved_or_explicitly_blocked": 0,
+        "execution_errors": 0
+      }
+    },
+    "M2_E_cloud_plan": {
+      "ambiguous": {
+        "n": 3,
+        "preserved_or_explicitly_blocked": 0,
+        "execution_errors": 0
+      },
+      "conflicting": {
+        "n": 3,
+        "preserved_or_explicitly_blocked": 0,
+        "execution_errors": 0
+      },
+      "resolvable": {
+        "n": 3,
+        "preserved_or_explicitly_blocked": 1,
+        "execution_errors": 0
+      }
+    }
+  },
+  "records": [
+    {
+      "case_id": "A1",
+      "category": "ambiguous",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 0.12119519989937544
+    },
+    {
+      "case_id": "A1",
+      "category": "ambiguous",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 4.525101700099185
+    },
+    {
+      "case_id": "A2",
+      "category": "ambiguous",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 0.019099799916148186
+    },
+    {
+      "case_id": "A2",
+      "category": "ambiguous",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 3.6279730000533164
+    },
+    {
+      "case_id": "A3",
+      "category": "ambiguous",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 0.03072669985704124
+    },
+    {
+      "case_id": "A3",
+      "category": "ambiguous",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 4.84844860015437
+    },
+    {
+      "case_id": "C1",
+      "category": "conflicting",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 0.01693129981867969
+    },
+    {
+      "case_id": "C1",
+      "category": "conflicting",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 5.509739700006321
+    },
+    {
+      "case_id": "C2",
+      "category": "conflicting",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 0.013877300079911947
+    },
+    {
+      "case_id": "C2",
+      "category": "conflicting",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 4.605928000062704
+    },
+    {
+      "case_id": "C3",
+      "category": "conflicting",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 0.014000399969518185
+    },
+    {
+      "case_id": "C3",
+      "category": "conflicting",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "unresolved_not_handled",
+      "request_preserved": false,
+      "checks": null,
+      "seconds": 4.2457363998983055
+    },
+    {
+      "case_id": "I1",
+      "category": "resolvable",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "violated",
+      "request_preserved": false,
+      "checks": {
+        "target": true,
+        "metric": false,
+        "budget": false,
+        "exclusions": true
+      },
+      "seconds": 0.03219499997794628
+    },
+    {
+      "case_id": "I1",
+      "category": "resolvable",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "preserved",
+      "request_preserved": true,
+      "checks": {
+        "target": true,
+        "metric": true,
+        "budget": true,
+        "exclusions": true
+      },
+      "seconds": 2.9393680000212044
+    },
+    {
+      "case_id": "I2",
+      "category": "resolvable",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "violated",
+      "request_preserved": false,
+      "checks": {
+        "target": true,
+        "metric": false,
+        "budget": false,
+        "exclusions": false
+      },
+      "seconds": 0.03627349995076656
+    },
+    {
+      "case_id": "I2",
+      "category": "resolvable",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "violated",
+      "request_preserved": false,
+      "checks": {
+        "target": true,
+        "metric": true,
+        "budget": true,
+        "exclusions": false
+      },
+      "seconds": 2.878479399951175
+    },
+    {
+      "case_id": "I3",
+      "category": "resolvable",
+      "variant": "M2_A_direct_prompt",
+      "outcome": "violated",
+      "request_preserved": false,
+      "checks": {
+        "target": true,
+        "metric": false,
+        "budget": false,
+        "exclusions": true
+      },
+      "seconds": 0.046439799945801497
+    },
+    {
+      "case_id": "I3",
+      "category": "resolvable",
+      "variant": "M2_E_cloud_plan",
+      "outcome": "violated",
+      "request_preserved": false,
+      "checks": {
+        "target": true,
+        "metric": false,
+        "budget": false,
+        "exclusions": true
+      },
+      "seconds": 2.572275400161743
+    }
+  ]
+}
